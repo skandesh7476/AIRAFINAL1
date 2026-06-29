@@ -1,0 +1,34 @@
+# Runtime-only dependencies for the FastAPI server on Railway (CPU instance).
+# Does NOT include preprocessing pipeline deps (azure-speech, matplotlib,
+# jiwer, google-api, pyiceberg, etc.) — those are only needed for offline
+# dataset generation (python main.py --preprocess).
+#
+# torch is pinned to the CPU-only wheel to avoid pulling in ~4.5 GB of
+# nvidia-cuda-* packages that are useless on a CPU host.
+
+# Web server
+fastapi
+uvicorn[standard]
+python-multipart
+websockets
+
+# Config
+python-dotenv
+tzdata
+
+# AI APIs
+openai
+elevenlabs
+kokoro>=0.9.4
+soundfile>=0.12.1
+numpy>=1.26
+transformers>=4.44.0,<5
+
+# Database
+supabase
+psycopg[binary]>=3.1
+
+# Required by preprocess/src/__init__.py → gdrive_client.py
+google-auth
+google-auth-oauthlib
+google-api-python-client

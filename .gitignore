@@ -1,0 +1,43 @@
+.env
+.venv/
+.venv311/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+.DS_Store
+
+# Google Drive credentials (never commit)
+gdrive_credentials.json
+token.json
+
+# Claude artifacts
+PLAN.md
+plan.md
+CLAUDE.md
+
+# Generated data files (run pipeline to reproduce)
+data/audio/*
+data/raw_transcripts.json
+data/samples.json
+data/metadata.json
+data/transcripts.json
+data/rejected_samples.json
+data/user_memories/
+data/emotion_history/
+data/reminders/
+data/report_draft_shalini.md
+
+# Frontend dashboard
+frontend/dashboard/node_modules/
+frontend/dashboard/.env
+frontend/dashboard/dist/
+
+# Prompt/Output artifacts
+persona/print_sample_prompt.py
+persona/sample_prompt_row17.txt
+# Validation debug artefacts
+validation_prompts/
+

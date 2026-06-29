@@ -1,0 +1,31 @@
+[project]
+name = "bt4103"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "azure-cognitiveservices-speech",
+    "requests>=2.31.0",
+    "python-dotenv>=1.0.0",
+    "tzdata>=2025.2",
+    "supabase>=2.0.0",
+    "openai>=1.0.0",
+    "kokoro>=0.9.4",
+    "soundfile>=0.12.1",
+    "numpy>=1.26",
+    "google-auth>=2.0.0",
+    "google-auth-oauthlib>=1.0.0",
+    "google-api-python-client>=2.0.0",
+    "transformers>=4.44.0,<5",
+    "torch>=2.10.0",
+    "elevenlabs>=2.39.0",
+    "matplotlib>=3.7.0",
+    "jiwer>=3.0.0",
+    "sacrebleu>=2.3.0",
+    "nltk>=3.8.0",
+    "uvicorn>=0.44.0",
+    "fastapi>=0.135.3",
+    "python-multipart>=0.0.26",
+    "psycopg[binary]>=3.1",
+]

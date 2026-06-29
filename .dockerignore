@@ -1,0 +1,17 @@
+.git/
+.idea/
+.vscode/
+.venv/
+.venv311/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.env
+error.log
+output.log
+static/audio/
+coqui_tts_sample.wav
+node_modules/
+dashboard/node_modules/
